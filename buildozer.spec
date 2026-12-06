@@ -1,4 +1,4 @@
-﻿app
+﻿[app]
 
 title = Eram Download Manager
 package.name = eramdownloader
